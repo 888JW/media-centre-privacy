@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy · Media Centre</title>
+<style>
+:root{color-scheme:dark;background:#091019;color:#f4f7f7;font:18px/1.58 system-ui,sans-serif}
+body{max-width:42rem;margin:auto;padding:clamp(1.2rem,6vw,4rem)}
+header{border-bottom:1px solid #294254;padding-bottom:1.6rem}
+strong,a{color:#c6f5aa}a{text-underline-offset:.22em}
+h1{font-size:clamp(2.4rem,7vw,3.7rem);letter-spacing:-.04em;line-height:1.1;margin:.6rem 0}
+h2{letter-spacing:-.02em;font-size:1.4rem;margin:1.8rem 0 .4rem}
+p{color:#d6e2e9;margin:.5rem 0 1rem}small{color:#acc2cf}
+aside{padding:1rem 1.2rem;border-left:3px solid #80d9c6;background:#102333}
+</style>
+</head>
+<body>
+<header><strong>Media Centre</strong><h1>Privacy notice</h1><small>Published by 888JW · 15 December 2026</small></header>
+<main>
+<h2>Playing videos on your PC</h2>
+<p>To play local videos, you choose files on your computer. Media Centre saves file paths, playback positions and favourites in your Windows profile. It opens the selected videos in the included mpv player. You can use these features without signing in to a service.</p>
+<p>The publisher does not run a server that receives your viewing history, passwords or voice recordings. When you use an online feature, your device communicates with the service you choose. That service can see your network address and may keep its own records.</p>
+<h2>Connecting a library or TV service</h2>
+<p>Jellyfin receives your login, a device identifier, searches, title selections and playback progress so it can show your library and resume videos. Your TV provider receives your login, guide requests and viewing selections. Media Centre passes streams to the player through a temporary connection on your PC.</p>
+<aside><strong>Choose HTTPS whenever possible.</strong> If you approve an HTTP-only TV connection, anyone able to intercept the traffic can read your credentials and viewing activity or alter the connection. Your login can also appear in network logs. Decline the warning to prevent that connection.</aside>
+<h2>Voice control and requests</h2>
+<p>When you configure Google Gemini Live and start a voice session, the app sends your API key to Google for authentication. It sends microphone audio, up to 30 titles from the current list and the selected title to interpret your commands. Press F8 or Escape to end the conversation. You can navigate without voice control.</p>
+<p>For title requests, the app sends your API key and searches to the Seerr server you configure. It uses Windows speech recognition locally for spoken confirmation. After you confirm, the app sends the chosen title identifier and any season selection to Seerr.</p>
+<h2>Streaming websites</h2>
+<p>Links to streaming services open in a separate Microsoft Edge profile. Websites receive your requests and any sign-in details you provide there. They can store cookies and sign-in sessions in the browser. Use the website to sign out and manage its records.</p>
+<h2>Viewing and removing saved information</h2>
+<p>Review your videos on Home and your saved channels and shows in Favourites. Removing a library entry leaves the original video on disk. Select a saved star again to remove the favourite. Local files, resume information and browser data may persist until you remove them. Windows can remove package-specific data when you uninstall the app.</p>
+<p>When you choose to remember access, Media Centre encrypts the Jellyfin session, TV credentials and API keys for your Windows user. Other programs running as you may still access them. The Jellyfin password is not saved. Use Sign out, Disconnect TV or Forget key to remove saved access. Disconnecting TV keeps your favourites.</p>
+<p>Use the connected service’s account tools or contact its operator to review or delete records held there, revoke tokens or change passwords. Removing local access does not erase those records.</p>
+<h2>Questions</h2>
+<p>Contact 888JW through <a href="https://github.com/888JW/media-centre-privacy/issues">GitHub Issues</a>. Questions there are public. Please leave out personal details, login information, server addresses and screenshots of your library.</p>
+</main>
+</body>
+</html>
